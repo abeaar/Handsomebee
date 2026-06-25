@@ -6,8 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		64BE7ADD2FECE43800BBFE57 /* .gitignore in Resources */ = {isa = PBXBuildFile; fileRef = 64BE7ADC2FECE43800BBFE57 /* .gitignore */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		64BE7ACE2FECE42200BBFE57 /* HandsomeBee.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HandsomeBee.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		64BE7ADC2FECE43800BBFE57 /* .gitignore */ = {isa = PBXFileReference; lastKnownFileType = text; path = .gitignore; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -32,6 +37,7 @@
 		64BE7AC52FECE42200BBFE57 = {
 			isa = PBXGroup;
 			children = (
+				64BE7ADC2FECE43800BBFE57 /* .gitignore */,
 				64BE7AD02FECE42200BBFE57 /* HandsomeBee */,
 				64BE7ACF2FECE42200BBFE57 /* Products */,
 			);
@@ -109,6 +115,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				64BE7ADD2FECE43800BBFE57 /* .gitignore in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
